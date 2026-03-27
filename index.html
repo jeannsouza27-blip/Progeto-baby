@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OKR das Pedras</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./script.js">
+</head>
+<body>
+  <header>
+    <h1>OKR das Pedras</h1>
+    <p>Organize seus objetivos com foco no que realmente importa</p>
+  </header>
+
+  <main>
+         <section class="card1" style="text-align-last: left;">
+      <h2>Principais Conceitos</h2>
+      <p>Pedras grandes (PRIORIDADE MÁXIMA)      </p>
+      <p>Pedras médias (IMPORTANTE)</p>
+      <p>Areia (INTERMEDIÁRIA)</p>
+    <p>Esses elementos representam as tarefas e atividades que você precisa realizar para alcançar seus objetivos. As pedras grandes são as mais importantes e devem ser priorizadas, seguidas pelas pedras médias e, por último, pela areia. A ideia é garantir que as tarefas mais significativas sejam concluídas primeiro,/
+   </section>
+
+
+    <section class="card">
+      <h2>Meu Objetivo</h2>
+      <input type="text" id="goalInput" placeholder="Digite seu objetivo">
+      <button id="saveGoalBtn">Salvar Objetivo</button>
+      <p id="goalText"></p>
+    </section>
+
+    <section class="card">
+      <h2>Resultados-Chave</h2>
+      <input type="text" id="krInput" placeholder="Digite um resultado-chave">
+      <button id="addKrBtn">Adicionar</button>
+      <ul id="krList"></ul>
+    </section>
+
+    <section class="stones-container">
+      <div class="card">
+        <h2>Pedras Grandes</h2>
+        <input type="text" id="bigStoneInput" placeholder="Adicionar tarefa importante">
+        <button onclick="addTask('big')">Adicionar</button>
+        <ul id="bigList"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Pedras Médias</h2>
+        <input type="text" id="mediumStoneInput" placeholder="Adicionar tarefa intermediária">
+        <button onclick="addTask('medium')">Adicionar</button>
+        <ul id="mediumList"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Areia</h2>
+        <input type="text" id="smallStoneInput" placeholder="Adicionar tarefa menor">
+        <button onclick="addTask('small')">Adicionar</button>
+        <ul id="smallList"></ul>
+      </div>
+    </section>
+
+    
+
+    <section class="card">
+      <h2>Progresso</h2>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <p id="progressText">0% concluído</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Jeann Souza</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
